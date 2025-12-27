@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "realtor",
-    "slug": "realtor",
+    "name": "Campus Realtor",
+    "slug": "camous_realtor",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
